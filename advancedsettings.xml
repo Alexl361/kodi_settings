@@ -1,0 +1,7 @@
+<advancedsettings version="1.0">
+  <cache>
+    <buffermode>1</buffermode>       <!-- Buffer all filesystems -->
+    <memorysize>256000000</memorysize> <!-- ~256 MB buffer -->
+    <readfactor>4</readfactor>        <!-- Cache fill rate multiplier -->
+  </cache>
+</advancedsettings>
